@@ -1,0 +1,20 @@
+# Secrets (API keys)
+.env
+*.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Data the app generates at runtime
+ragverse-ai/backend/chroma_db/
+ragverse-ai/backend/uploads/
+
+# Editor settings
+.vscode/
