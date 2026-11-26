@@ -10,32 +10,38 @@ function QueryPanel({setResponseData,queryHistory,setQueryHistory,setComparisonD
         setLoading(true)
         try{
             const endpoint = selectedRag === "hybrid"
-
                                 ? "http://127.0.0.1:8000/hybrid-query"
 
-                                : selectedRag === "compare"
-
-                                ? "http://127.0.0.1:8000/compare-rags"
-                                
-                                :selectedRag==="adaptive"
-                                
+                                :selectedRag==="adaptive"                    
                                 ?"http://127.0.0.1:8000/adaptive-query"
+
                                 :selectedRag==="agentic"
                                 ?"http://127.0.0.1:8000/agentic-query"
+
                                 :selectedRag==="corrective"
                                 ?"http://127.0.0.1:8000/corrective-query"
+
                                 :selectedRag==="self"
                                 ?"http://127.0.0.1:8000/self-query"
+
                                 :selectedRag==="fusion"
                                 ?"http://127.0.0.1:8000/fusion-query"
+
                                 :selectedRag==="rerank"
                                 ?"http://127.0.0.1:8000/rerank-query"
+
                                 :selectedRag==="multihop"
                                 ?"http://127.0.0.1:8000/multihop-query"
+
                                 :selectedRag==="graph"
                                 ?"http://127.0.0.1:8000/graph-query"
+
+                                :selectedRag === "compare"
+                                ? "http://127.0.0.1:8000/compare-rags"
+
                                 :selectedRag==="evaluate"
                                 ?"http://127.0.0.1:8000/evaluate-all"
+
                                 :selectedRag==="benchmark"
                                 ?"http://127.0.0.1:8000/evaluate-quality-benchmark"
 
@@ -92,10 +98,6 @@ function QueryPanel({setResponseData,queryHistory,setQueryHistory,setComparisonD
                     Hybrid RAG
                 </option>
 
-                <option value="compare">
-                    Compare RAGs
-                </option>
-
                 <option value="adaptive">
                     Adaptive RAG
                 </option>
@@ -120,6 +122,11 @@ function QueryPanel({setResponseData,queryHistory,setQueryHistory,setComparisonD
                 <option value="graph">
                     Graph RAG
                 </option>
+
+                <option value="compare">
+                    Compare RAGs
+                </option>
+                
                 <option value="evaluate">
                     Evaluate All RAGs
                 </option>

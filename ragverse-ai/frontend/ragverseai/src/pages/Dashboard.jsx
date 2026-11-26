@@ -10,7 +10,7 @@ import EvaluationDashboard from "../components/EvaluationDashboard";
 import QualityLeaderboard from "../components/QualityLeaderboard";
 import PipelineExplorer from "../components/PipelineExplorer";
 import BenchmarkCharts from "../components/BenchmarkCharts";
-function Dashboard(){
+function Dashboard(){ 
     const[responseData, setResponseData] = useState(null);
     const[queryHistory, setQueryHistory] = useState([]);
     const [comparisonData, setComparisonData] = useState(null);

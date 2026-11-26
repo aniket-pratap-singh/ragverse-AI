@@ -32,7 +32,7 @@ async def upload_pdf(file: UploadFile = File(...)):
             "chunks":
                 len(chunks)
         }
-    )
+    ) 
     embeddings=generate_embeddings(chunks)
     store_embeddings(chunks, embeddings, file.filename)
 
