@@ -10,7 +10,7 @@ from app.evaluation.judge_evaluator import evaluate_answer,evaluate_quality_resp
 from app.evaluation.benchmark_queries import (
     TEST_QUERIES
 )
-router = APIRouter()
+router = APIRouter() 
 
 
 @router.post("/evaluate-all")
